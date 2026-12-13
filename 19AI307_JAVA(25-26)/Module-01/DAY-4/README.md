@@ -24,8 +24,8 @@ To write a Java program that calculates the average of elements in an array.
  ```
 /*
 Program to implement a Array concept using Java
-Developed by: AJITH A
-RegisterNumber: 212224230012
+Developed by: SAIPRASATH P
+RegisterNumber: 212224230238
 */
 ```
 
