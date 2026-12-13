@@ -30,8 +30,8 @@ To define a class Car with attributes brand, color, and year; create two objects
 
 /*
 Program to implement a Class and Objects using Java
-## Developed by: AJITH A
-## RegisterNumber: 212224230012
+## Developed by:SAIPRASATH P
+## RegisterNumber: 212224230238
 */
 
 ## SOURCE CODE:
